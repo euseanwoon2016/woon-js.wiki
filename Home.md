@@ -30,7 +30,7 @@ The console output will be `Hello World`, and the body will have `Hello World` w
 class StateExampleComponent extends Component {
   // Init will run before build
   init() {
-    this.setState('counter', 0);
+    this.newState('counter', 0);
   }
 
   // Simple counter example
